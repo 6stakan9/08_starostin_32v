@@ -5,79 +5,135 @@ header {
   padding: 0 100px;
   height: 100px;
   border-bottom: 3px solid var(--light_blue);
-
+  position: relative;
   .logo {
-    font-size: 36px;
     cursor: pointer;
-    #logo{
+    #logo {
       height: 50px;
       width: auto;
     }
   }
+  .navTheme{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+    ul{
+      padding: 0;
+    }
+    button{
+      padding: 0;
+      height: fit-content;
+      background: none;
+      border: none;
+      border-radius: 0;
 
-  nav {
+    }
+
+  }
+
+  /* ----------- ДЕСКТОП МЕНЮ ----------- */
+  .menu {
     ul {
       display: flex;
-      justify-content: space-between;
-      align-items: center;
       gap: 50px;
 
       li {
         font-size: 24px;
         font-weight: bold;
-        text-decoration: none;
-        color: black;
         list-style: none;
         cursor: pointer;
       }
     }
   }
 
-  /* ---------- TABLET 768–1279px ---------- */
-  @media (max-width: 1279px) and (min-width: 768px) {
-    padding: 0 40px;
-    height: 90px;
+  /* ----------- БУРГЕР (изначально скрыт) ----------- */
+  .burger {
+    display: none;
+    width: 30px;
+    height: 22px;
+    flex-direction: column;
+    justify-content: space-between;
+    cursor: pointer;
 
-    .logo {
-      font-size: 30px;
-      #logo{
-        height: 35px;
-        width: auto;
+    span {
+      display: block;
+      height: 4px;
+      width: 100%;
+      background: var(--Light_Dark);
+      border-radius: 3px;
+      transition: 0.3s;
+    }
+  }
+
+  /* ---------- MOBILE & TABLET ≤1279px ---------- */
+  @media (max-width: 1279px) {
+    padding: 0 30px;
+
+    /* Показываем бургер */
+    .burger {
+      display: flex;
+    }
+
+    /* Прячем меню по умолчанию */
+    .menu {
+      position: absolute;
+      top: 100px;
+      right: 0;
+      width: 100%;
+      background: var(--Dark_Light);
+      display: none;
+      justify-content: center;
+      padding: 20px 0;
+      border-bottom: 2px solid var(--Dark_Light);
+
+      ul {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+
+        li {
+          font-size: 22px;
+        }
       }
     }
 
-    nav {
-      ul {
-        gap: 30px;
-        padding: 0;
-        li {
-          font-size: 20px;
-        }
-      }
+    /* Открытое меню */
+    .menu.open {
+      display: flex;
+    }
+
+    /* Анимация бургера */
+    .burger.active span:nth-child(1) {
+      transform: translateY(9px) rotate(45deg);
+    }
+    .burger.active span:nth-child(2) {
+      opacity: 0;
+    }
+    .burger.active span:nth-child(3) {
+      transform: translateY(-9px) rotate(-45deg);
+    }
+
+    /* Прячем обычное меню на малых экранах */
+    .menu ul {
+      display: none;
+    }
+
+    .menu.open ul {
+      display: flex;
     }
   }
 
   /* ---------- MOBILE ≤767px ---------- */
   @media (max-width: 767px) {
     padding: 0 20px;
-    height: 80px;
 
-    .logo {
-      font-size: 26px;
-      #logo{
-        height: 25px;
-        width: auto;
-      }
+    .logo #logo {
+      height: 30px;
     }
 
-    nav {
-      ul {
-        gap: 20px;
-        padding: 0;
-        li {
-          font-size: 16px;
-        }
-      }
+    .menu ul li {
+      font-size: 18px;
     }
   }
 }

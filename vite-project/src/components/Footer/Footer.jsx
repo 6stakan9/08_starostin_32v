@@ -44,7 +44,6 @@ const Footer = () => {
                         <ul>
                             <li><NavLink id="link_pages" to={"/Kontacts"}>Контакты</NavLink></li>
                             <li><NavLink id="link_pages" to={"/AboutUs"}>О нас</NavLink></li>
-                            <li><a>Наши клубы</a></li>
                             <li><NavLink id="link_pages" to={"/ShowcaseGoods"}>Витрина</NavLink></li>
                         </ul>
                     </nav>

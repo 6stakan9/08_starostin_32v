@@ -1,14 +1,14 @@
 import App from '../App.jsx';
-import { createBrowserRouter } from 'react-router-dom';
+import { createHashRouter } from 'react-router-dom';
 import AboutPage from '../pages/AboutPage.jsx';
 import ShowcaseGoods from '../pages/ShowcaseGoods.jsx';
 import AboutUs from '../pages/AboutUs.jsx';
 import Kontacts from '../pages/Kontacts.jsx';
 
 
-export const router = createBrowserRouter([
+export const router = createHashRouter([
     {
-        path: '/AboutPage',
+        path: '/',
         element: <AboutPage />
     },
     {

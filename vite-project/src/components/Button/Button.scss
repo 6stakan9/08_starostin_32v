@@ -11,7 +11,8 @@ button {
   font-size: 36px;
   float: right;
   cursor: pointer;
-
+  background: var(--Dark_Light);
+  color: var(--Light_Dark);
   // Desktop ≥1280px
   @media (min-width: 1280px) {
     padding: 20px 50px;

@@ -1,10 +1,12 @@
 .welcome {
-  background-image: url("./assets/img/welcome.png");
+  background-image: linear-gradient(
+                  rgba(0, 0, 0, 0.5),
+                  rgba(0, 0, 0, 0.5)
+  ), url("./assets/img/welcome.png");
   height: 978px;
   width: 100%;
   background-size: cover;
   padding: 100px 0;
-
   .welcomeBox {
     margin: 0 100px;
     height: 100%;
@@ -20,7 +22,7 @@
 
       .WelcomeName {
         p {
-          font-size: 48px;
+          font-size: 96px;
           font-weight: bolder;
           margin: 0;
         }
@@ -48,7 +50,7 @@
         gap: 50px;
 
         .WelcomeName p {
-          font-size: 40px;
+          font-size: 76px;
         }
 
         .WelcomeSubtitle p {
@@ -73,7 +75,7 @@
         gap: 30px;
 
         .WelcomeName p {
-          font-size: 28px;
+          font-size: 56px;
           text-align: center;
         }
 

@@ -36,12 +36,12 @@
     .line {
       width: 6px;
       height: 28px;
-      background: #cfcfcf;
+      background: var(--light_white);
       border-radius: 3px;
       transition: background 0.3s;
 
       &.active {
-        background: #000;
+        background: var(--dark);
       }
     }
   }

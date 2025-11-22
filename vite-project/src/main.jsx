@@ -9,7 +9,7 @@ import {ThemeProvider} from "./app/ThemeContext.js";
 createRoot(document.getElementById('root')).render(
     <StrictMode>
         <ThemeProvider>
-            <RouterProvider router={router}></RouterProvider>
+            <RouterProvider router={router} />
         </ThemeProvider>
     </StrictMode>,
 )

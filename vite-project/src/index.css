@@ -1,12 +1,31 @@
 @import "./scss/main.scss";
+:root {
+    --bg: #F5F7FA;
+    --text: #1A1A1A;
+    --light_blue: #4ab3ff;
+    --Light_Dark: #1A1A1A;
+    --Dark_Light: #F5F7FA;
+}
+
+[data-theme="dark"] {
+    --bg: #1A1A1A;
+    --text: #F5F7FA;
+    --light_blue: #6fc3ff;
+    --Light_Dark: #F5F7FA;
+    --Dark_Light: #1A1A1A;
+}
+
 body{
+    font-family: "Roboto Light", "Helvetica Neue", Helvetica, Arial, sans-serif;
     margin: 0;
+    background: var(--bg);
+    color: var(--text);
     p{
         margin: 0;
     }
     #link_pages{
         text-decoration: none;
-        color: black;
+        color: var(--text);
         list-style: none;
     }
 }
